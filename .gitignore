@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+venv/
+.env
+.env.*
+
+# Virtual env
+venv/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+docs/
+.eggs/
+*.egg-info/
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+e.g.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Docker
+docker-compose.override.yml
+.env.local
+
+# n8n data
+n8n/
+
+# data
+data/
+
+# logs
+logs/
+*.log
+
+# node_modules
+node_modules/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local env files
+.env.local
+.env.development
+.env.production
+
+# Ignore secrets
+secrets.json
+
+# Misc
+*.swp
+
+# Ignore compiled C extensions
+*.so
